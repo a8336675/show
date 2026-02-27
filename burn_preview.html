@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>多轨转场-燃烧特效（得物）</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB",
+          "Microsoft YaHei", sans-serif;
+        line-height: 1.5;
+      }
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px 16px 48px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 22px;
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 16px;
+        opacity: 0.8;
+        font-size: 14px;
+      }
+      .card {
+        border: 1px solid rgba(127, 127, 127, 0.25);
+        border-radius: 12px;
+        padding: 16px;
+        margin-top: 16px;
+        background: rgba(127, 127, 127, 0.06);
+      }
+      .video-row {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+      .video-col {
+        flex: 1 1 420px;
+        min-width: 280px;
+      }
+      .video-title {
+        margin: 0 0 10px;
+        font-size: 14px;
+        font-weight: 600;
+        opacity: 0.9;
+      }
+      video {
+        width: 50%;
+        height: auto;
+        border-radius: 10px;
+        background: #000;
+        display: block;
+        margin: 0 auto;
+      }
+      .hint {
+        margin-top: 10px;
+        font-size: 12px;
+        opacity: 0.75;
+      }
+      a {
+        color: inherit;
+      }
+      code {
+        padding: 0 6px;
+        border-radius: 6px;
+        background: rgba(127, 127, 127, 0.12);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>多轨转场-燃烧特效（得物）</h1>
+      <p>项目要求调节形状线条粗细时，只往形状内部调节（左视频）；但实际上是往形状内部同时调节（右视频）。</p>
+
+      <div class="card">
+        <div class="video-row">
+          <div class="video-col">
+            <div class="video-title">多轨视频转场（燃烧效果）</div>
+            <video controls playsinline preload="metadata">
+              <source src="./burn.mp4" type="video/mp4" />
+              你的浏览器不支持 HTML5 video 播放。
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+
